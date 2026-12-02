@@ -187,7 +187,7 @@ ALU_FUN_tb = 4'b0000;
  ALU_FUN_tb = 4'b1011;
  
  #clk_period
- if(ALU_out_tb == 16'b0010 && flags == 4'd2)
+ if(ALU_out_tb == 16'b0001 && flags == 4'd2)
  $display("CMP_GR is passed");
  else 
  $display("CMP_GR is failed");
