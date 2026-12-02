@@ -70,10 +70,21 @@ The testbench uses conditional statements to compare actual outputs with expecte
 ## Tools Used
 - Verilog HDL
 - Xilinx Vivado
-- Icarus Verilog
-- Visual Studio Code
+
 
 ## Implementation
 The ALU is implemented using a combinational always @(*) block and a case statement to select the required operation based on ALU_FUN.
 
-A
+A separate testbench is used for functional verification through simulation.
+
+## Future Improvements
+- Improve shift operation implementation.
+- Handle division-by-zero conditions.
+- Verify carry and borrow conditions.
+- Improve testbench coverage with additional input combinations.
+- Implement clock-based operation if required.
+
+## Author
+Chetan Kundanagar
+
+ECE Student | Aspiring RTL/VLSI Engineer
